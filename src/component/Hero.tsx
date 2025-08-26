@@ -2,26 +2,24 @@ import React from "react";
 
 const Hero: React.FC = () => {
   return (
-    <section className="relative w-full min-h-screen flex items-center justify-center bg-black overflow-hidden text-center ">
+    <section className="relative w-full h-[60vh] sm:h-[70vh] md:h-screen flex items-center justify-center bg-black overflow-hidden text-center">
       {/* Background video */}
-      <div className="absolute inset-0 flex items-center justify-center">
-        <div className="relative w-full max-w-[900px] sm:w-[600px] md:w-[900px] overflow-hidden">
-          <video
-            className="w-full h-auto object-cover opacity-50 
-              [mask-image:radial-gradient(circle,white,transparent)] 
-              [mask-repeat:no-repeat] [mask-position:center] [mask-size:100%_100%]"
-            autoPlay
-            loop
-            muted
-            playsInline
-          >
-            <source src="/GettyImages-1372004493.mp4" type="video/mp4" />
-          </video>
-        </div>
+      <div className="absolute inset-0">
+        <video
+          className="w-full h-full object-cover opacity-50
+            [mask-image:radial-gradient(circle,white,transparent)]
+            [mask-repeat:no-repeat] [mask-position:center] [mask-size:100%_100%]"
+          autoPlay
+          loop
+          muted
+          playsInline
+        >
+          <source src="/GettyImages-1372004493.mp4" type="video/mp4" />
+        </video>
       </div>
 
       {/* Foreground content */}
-      <div className="relative z-10 max-w-2xl mx-auto px-2">
+      <div className="relative z-10 max-w-2xl mx-auto px-4">
         <h1 className="text-2xl sm:text-4xl md:text-6xl font-bold text-white leading-snug sm:leading-tight">
           Future of Advanced <br className="hidden sm:block" /> Materials
         </h1>

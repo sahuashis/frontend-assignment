@@ -163,9 +163,7 @@ export default function LuminescentLanding() {
           </div>
         </div>
       </section>
-       <section className=" relative m-5  py-5  ">
- 
-      </section>
+       
 
 
       {/* Bottom content */}
@@ -226,18 +224,16 @@ export default function LuminescentLanding() {
       </div>
     </div>
   </div>
-
-  {/* Decorative neon rail */}
-  <NeonRail className="right-4 top-0 bottom-0 h-[800px] hidden md:block" />
+  <NeonRail className="right-15 top-0 bottom-0 h-[800px] hidden md:block" />
 </section>
 
 
-      {/* Banner */}
+      
       <Banner />
-      {/* card */}
+
+    
       <section className=" relative">
         <Card />
-        
         <NeonRail className="right-15  top-0  bottom-0 h-full hidden md:block" />
       </section>
       <section>

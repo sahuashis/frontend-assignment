@@ -33,59 +33,51 @@ const Card = () => {
   ];
 
   return (
-    <>
-      {/* Main Split Layout */}
-      <section className="bg-black text-white py-16 px-6 md:px-16">
-        <div className="grid grid-cols-1 md:grid-cols-[80%_20%] gap-10">
-          {/* LEFT SIDE - 80% (All Content, Centered Vertically) */}
-          <div className="flex flex-col justify-center">
-            {/* Heading */}
-            <div className="flex flex-col md:flex-row justify-start items-start md:items-center mb-12 gap-6">
-              <h2 className="text-3xl md:text-4xl font-bold leading-snug">
-                Whats New At Brands
-              </h2>
-            </div>
-
-            {/* Cards Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 justify-center p-4">
-              {cards.map((card, i) => (
-                <div
-                  key={i}
-                  className="relative w-[320px] h-[320px] md:w-[450px] md:h-[450px] 
-        rounded-3xl bg-zinc-900 border border-zinc-800 shadow-lg 
-        overflow-hidden p-6 flex flex-col justify-center items-center text-center"
-                >
-                  {/* Gradient Background */}
-                  <div
-                    className={`absolute inset-0 rounded-3xl bg-gradient-to-br ${card.gradient} opacity-50 blur-2xl`}
-                  ></div>
-
-                  {/* Content */}
-                  <div className="relative flex flex-col space-y-4 text-start">
-                    <h3 className="text-xl md:text-2xl font-semibold">
-                      {card.title}
-                    </h3>
-                    <p className="text-gray-300 text-sm md:text-base leading-relaxed line-clamp-4">
-                      {card.text}
-                    </p>
-                    <p className="text-gray-300 text-sm md:text-base leading-relaxed line-clamp-2">
-                      {card.conclusation}
-                    </p>
-                  </div>
-                </div>
-              ))}
-            </div>
+    <section className="bg-black text-white py-16 px-4 sm:px-6 md:px-16">
+      <div className="grid grid-cols-1 md:grid-cols-[80%_20%] gap-10">
+        {/* LEFT SIDE - 80% (Content) */}
+        <div className="flex flex-col justify-center">
+          {/* Heading */}
+          <div className="flex flex-col md:flex-row justify-start items-start md:items-center mb-12 gap-6">
+            <h2 className="text-3xl pl-10 sm:text-3xl md:text-4xl font-bold leading-snug">
+              Whats New At Brands
+            </h2>
           </div>
 
-          {/* RIGHT SIDE - 20% (Gap) */}
-          <div className="hidden md:block"></div>
+          {/* Cards Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 justify-center">
+            {cards.map((card, i) => (
+              <div
+                key={i}
+                className="relative w-full max-w-sm sm:max-w-xs md:max-w-md 
+                h-[320px] sm:h-[350px] md:h-[450px] 
+                rounded-3xl bg-zinc-900 border border-zinc-800 shadow-lg 
+                overflow-hidden p-6 flex flex-col justify-center items-center text-center mx-auto"
+              >
+                {/* Gradient Background */}
+                <div
+                  className={`absolute inset-0 rounded-3xl bg-gradient-to-br ${card.gradient} opacity-50 blur-2xl`}
+                ></div>
+
+                {/* Content */}
+                <div className="relative flex flex-col space-y-4 text-start">
+                  <h3 className="text-xl md:text-2xl font-semibold">{card.title}</h3>
+                  <p className="text-gray-300 text-sm md:text-base leading-relaxed line-clamp-4">
+                    {card.text}
+                  </p>
+                  <p className="text-gray-300 text-sm md:text-base leading-relaxed line-clamp-2">
+                    {card.conclusation}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
-      </section>
 
-      
-
-     
-    </>
+        {/* RIGHT SIDE - 20% Gap */}
+        <div className="hidden md:block"></div>
+      </div>
+    </section>
   );
 };
 

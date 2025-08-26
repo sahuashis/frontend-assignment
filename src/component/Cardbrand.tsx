@@ -1,7 +1,7 @@
-import React from 'react'
+import React from "react";
 
 const Cardbrand = () => {
-    const cards = [
+  const cards = [
     {
       title: "Synthesis",
       conclusation:
@@ -31,56 +31,53 @@ const Cardbrand = () => {
       gradient: "from-pink-600/30 via-purple-700/40 to-violet-600/30",
     },
   ];
+
   return (
-    <div>
-         <section className="bg-black text-white py-16 px-6 md:px-16">
-        <div className="grid grid-cols-1 md:grid-cols-[20%_80%] gap-10">
-          {/* LEFT SIDE - 20% (Gap) */}
-          <div className="hidden md:block"></div>
+    <section className="bg-black text-white py-16 px-4 sm:px-6 md:px-16">
+      <div className="grid grid-cols-1 md:grid-cols-[20%_80%] gap-10">
+        {/* LEFT SIDE - 20% (Gap) */}
+        <div className="hidden md:block"></div>
 
-          {/* RIGHT SIDE - 80% (All Content) */}
-          <div>
-            {/* Heading & Button */}
-            <div className="flex flex-col md:flex-row justify-start items-start md:items-center mb-12 gap-6">
-              <h2 className="text-3xl md:text-4xl font-bold leading-snug">
-                Whats New At Brands
-              </h2>
-            </div>
+        {/* RIGHT SIDE - 80% (All Content) */}
+        <div>
+          {/* Heading */}
+          <div className="flex flex-col md:flex-row justify-start items-start md:items-center mb-12 gap-6">
+            <h2 className="text-3xl sm:text-4xl font-bold leading-snug">
+              Whats New At Brands
+            </h2>
+          </div>
 
-            {/* Cards Grid */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 justify-center">
-              {cards.map((card, i) => (
+          {/* Cards Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8 justify-center">
+            {cards.map((card, i) => (
+              <div
+                key={i}
+                className="relative w-full sm:max-w-[320px] md:max-w-[450px] aspect-square
+                  rounded-3xl bg-zinc-900 border border-zinc-800 shadow-lg 
+                  overflow-hidden p-6 flex flex-col justify-center mx-auto"
+              >
+                {/* Gradient Background */}
                 <div
-                  key={i}
-                  className="relative w-[320px] h-[320px] md:w-[450px] md:h-[450px] 
-        rounded-3xl bg-zinc-900 border border-zinc-800 shadow-lg 
-        overflow-hidden p-6 flex flex-col justify-center"
-                >
-                  {/* Gradient Background */}
-                  <div
-                    className={`absolute inset-0 rounded-3xl bg-gradient-to-br ${card.gradient} opacity-50 blur-2xl`}
-                  ></div>
+                  className={`absolute inset-0 rounded-3xl bg-gradient-to-br ${card.gradient} opacity-50 blur-2xl`}
+                ></div>
 
-                  {/* Content */}
-                  <div className="relative flex flex-col space-y-4">
-                    <h3 className="text-xl md:text-2xl font-semibold">
-                      {card.title}
-                    </h3>
-                    <p className="text-gray-300 text-sm md:text-base leading-relaxed line-clamp-4">
-                      {card.text}
-                    </p>
-                    <p className="text-gray-300 text-sm md:text-base leading-relaxed line-clamp-2">
-                      {card.conclusation}
-                    </p>
-                  </div>
+                {/* Content */}
+                <div className="relative flex flex-col space-y-4">
+                  <h3 className="text-xl md:text-2xl font-semibold">{card.title}</h3>
+                  <p className="text-gray-300 text-sm md:text-base leading-relaxed line-clamp-4">
+                    {card.text}
+                  </p>
+                  <p className="text-gray-300 text-sm md:text-base leading-relaxed line-clamp-2">
+                    {card.conclusation}
+                  </p>
                 </div>
-              ))}
-            </div>
+              </div>
+            ))}
           </div>
         </div>
-      </section>
-    </div>
-  )
-}
+      </div>
+    </section>
+  );
+};
 
-export default Cardbrand
+export default Cardbrand;

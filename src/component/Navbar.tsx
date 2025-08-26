@@ -22,7 +22,7 @@ const Navbar: React.FC = () => {
       <div className="px-4 flex h-16 items-center justify-between md:justify-around">
         {/* Logo */}
         <a href="#home" className="flex items-center gap-2">
-          <div className="grid h-9 w-full place-items-center rounded-xl text-white text-3xl">
+          <div className="grid h-9 w-full place-items-center rounded-2xl text-white text-3xl">
             LOGO
           </div>
           <span className="sr-only">Logo</span>
@@ -34,7 +34,7 @@ const Navbar: React.FC = () => {
             <a
               key={item.href}
               href={item.href}
-              className="text-sm text-white hover:text-gray-300 transition-colors"
+              className="text-xl text-white hover:text-gray-300 transition-colors"
             >
               {item.label}
             </a>
