@@ -17,8 +17,6 @@ function App() {
       <Navbar />
       <Hero />
       <LuminescentLanding />
-      
-     
       <Footer />
     </main>
   )
